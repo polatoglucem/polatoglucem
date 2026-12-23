@@ -1,1 +1,3 @@
-I’m interested in neural networks.
+building 👻
+
+i like playing with neural nets, language models and systems.
